@@ -7,3 +7,5 @@ function update () {
 }
 requestAnimationFrame(update);
 ```
+
+[⬅️ Back](https://github.com/BlueZeeKing/Fireworks/wiki/Fireworks-class)

@@ -4,4 +4,4 @@ The launch function from the Fireworks class launches a firework to a specific p
 fireworks.launch(0,0,100,100); // startX startY endX endY
 ```
 
-[🔙 Back](https://github.com/BlueZeeKing/Fireworks/wiki/Fireworks-class)
+[⬅️ Back](https://github.com/BlueZeeKing/Fireworks/wiki/Fireworks-class)

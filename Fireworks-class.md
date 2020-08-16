@@ -1,0 +1,1 @@
+The fireworks class takes a canvas DOM as a input but you can also input the background color, the color of the firework (can be an array of colors and will be randomly chosen), and the color of the starting particle.

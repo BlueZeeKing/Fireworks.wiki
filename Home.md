@@ -1,4 +1,4 @@
-# Welcome to the Fireworks wiki!
+# 🎆 Welcome to the Fireworks wiki!
 
 * ## [Fireworks Class](https://github.com/BlueZeeKing/Fireworks/wiki/Fireworks-class)
     * #### [Launch Function](https://github.com/BlueZeeKing/Fireworks/wiki/Launch-Function)

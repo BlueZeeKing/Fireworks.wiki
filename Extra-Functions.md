@@ -11,3 +11,5 @@
 ## Details
 - All these functions are part of the fireworks class
 - These functions are not meant to be used
+
+[⬅️ Back](https://github.com/BlueZeeKing/Fireworks/wiki/Fireworks-class)
